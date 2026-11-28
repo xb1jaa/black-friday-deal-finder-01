@@ -80,7 +80,7 @@ function listHtml() {
     '<section class="method">' +
     '<h2>How the deals were checked</h2>' +
     '<p>Every price on this page was read on ' + CHECKED_DAY + ', on the store\u2019s ' +
-    'own product or search page, or in a deals roundup that names the store. The ' +
+    'own product page, or in a deals roundup that names the store. The ' +
     'source is named on each card. Nothing here is invented, and nothing is a ' +
     'price from an earlier sale. Prices move fast in this sale \u2014 check the ' +
     'store page before you pay.</p>' +
