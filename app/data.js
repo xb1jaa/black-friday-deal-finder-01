@@ -4,9 +4,9 @@
 // deals roundup that names the store. "usual" is the store's own reference
 // price: for Best Buy that is its "comparable value", not a proven prior sale
 // price, and the site says so. "checked" is when this session read the price.
-// Links are the store product pages (or the store's own search page for that
-// product) as the source showed them; short links are the source's own
-// redirect to the same product page.
+// Links are the store's own direct product pages, each verified in this
+// session; no search page or short redirect is used. "checked" is when this
+// session read the price.
 
 export const CHECKED_DAY = 'Sat 28 Nov 2026';
 
@@ -240,7 +240,7 @@ export const DEALS = [
     category: 'Phones',
     sale: 799.99,
     usual: 1099.99,
-    link: 'https://bestbuycreators.7tiv.net/gR1DQr',
+    link: 'https://www.bestbuy.com/product/apple-iphone-air-256gb-unlocked-space-black/JJGCQLRKC2',
     source: 'Best Buy product page',
     signal: 'strong',
     evidence: 'Read on Best Buy\u2019s own page: $799.99, $300 off comparable value, for the brand-new 5.6mm iPhone.',
@@ -253,7 +253,7 @@ export const DEALS = [
     category: 'Audio',
     sale: 249.99,
     usual: 399.99,
-    link: 'https://bestbuycreators.7tiv.net/JkNMzr',
+    link: 'https://www.bestbuy.com/product/marshall-stanmore-iii-bluetooth-home-speaker-with-bass-treble-volume-controls-and-3-5-mm-auxiliary-rca-inputs-brown/CFCR4HKKW5',
     source: 'Best Buy product page',
     signal: 'strong',
     evidence: 'Read on Best Buy\u2019s own page: $249.99, $150 off comparable value.',
@@ -266,7 +266,7 @@ export const DEALS = [
     category: 'Home',
     sale: 174.99,
     usual: 299.99,
-    link: 'https://bestbuycreators.7tiv.net/AgNXaD',
+    link: 'https://www.bestbuy.com/product/yale-assure-lock-2-smart-lock-wi-fi-deadbolt-with-touchscreen-keypad--fingerprint-access-black-suede/J7684KXPLY/sku/6554595',
     source: 'Best Buy product page',
     signal: 'strong',
     evidence: 'Doorbuster read on Best Buy\u2019s own page: $174.99, $125 off, deal ends today.',
@@ -332,7 +332,7 @@ export const DEALS = [
     category: 'Audio',
     sale: 99,
     usual: 299,
-    link: 'https://www.walmart.com/search?q=Beats+Studio+Pro',
+    link: 'https://www.walmart.com/ip/Beats-Studio-Pro-Wireless-Headphones-White-Black/20630967817',
     source: 'The Shortcut Black Friday hub',
     signal: 'strong',
     evidence: 'Two-thirds off list. Beats\u2019 flagship over-ears for $99 is a genuine cut, not a made-up one.',
@@ -345,7 +345,7 @@ export const DEALS = [
     category: 'Computing',
     sale: 379.99,
     usual: 449.99,
-    link: 'https://www.target.com/s?searchTerm=ipad+a16',
+    link: 'https://www.target.com/p/apple-ipad-a16-10-9-inch-wi-fi-128gb-2025-11th-generation-blue/-/A-85966318',
     source: 'Target.com',
     signal: 'strong',
     evidence: 'Read on Target\u2019s own site: $379.99, the cheapest price for this iPad in the sale \u2014 $19.01 under Best Buy.',
@@ -359,7 +359,7 @@ export const DEALS = [
     category: 'Computing',
     sale: 649.99,
     usual: 699.99,
-    link: 'https://www.target.com/s?searchTerm=macbook+neo',
+    link: 'https://www.target.com/p/apple-macbook-neo-a18-pro-2026-laptop-256gb-blush/-/A-91122045',
     source: 'Target.com',
     signal: 'routine',
     evidence: 'Only $50 off, and Amazon has listed it at $599. A small cut on Apple\u2019s cheapest laptop.',
@@ -372,7 +372,7 @@ export const DEALS = [
     category: 'Wearables',
     sale: 299.99,
     usual: 399.99,
-    link: 'https://www.target.com/s?searchTerm=apple+watch+series+12',
+    link: 'https://www.target.com/p/apple-watch-series-12-gps-42mm-black-aluminum-case-with-black-sport-band-m-l/-/A-91122644',
     source: 'Target.com',
     signal: 'new-low',
     evidence: 'All-time low for the new Series 12, per 9to5Toys, and read at $299.99 on Target\u2019s own site.',
@@ -385,7 +385,7 @@ export const DEALS = [
     category: 'Wearables',
     sale: 179.99,
     usual: 249.99,
-    link: 'https://www.target.com/s?searchTerm=apple+watch+series+12',
+    link: 'https://www.target.com/p/apple-watch-se-3-gps-40mm-starlight-aluminum-case-with-sand-sport-band-s-m/-/A-91122503',
     source: 'Target.com',
     signal: 'strong',
     evidence: 'Read on Target\u2019s own site at $179.99, $70 off the cheapest current Apple Watch.',
@@ -398,7 +398,7 @@ export const DEALS = [
     category: 'Audio',
     sale: 149.99,
     usual: 249.99,
-    link: 'https://mttswdr.co/target-airpods-pro-3-deal',
+    link: 'https://www.target.com/p/ap2022-true-wireless-bluetooth-headphones/-/A-85978609',
     source: 'Target product page',
     signal: 'new-low',
     evidence: 'Lowest price ever for the Pro 3, per 9to5Toys, and read at $149.99 in stock on Target\u2019s own product page.',
@@ -424,7 +424,7 @@ export const DEALS = [
     category: 'Gaming',
     sale: 54.99,
     usual: 74.99,
-    link: 'https://www.target.com/s?searchTerm=dualsense+wireless+controller',
+    link: 'https://www.target.com/p/dualsense-wireless-controller-for-playstation-5-gray-camo/-/A-87650533',
     source: 'Target.com',
     signal: 'strong',
     evidence: 'Read on Target\u2019s own site at $54.99, $20 off the standard PS5 pad.',
@@ -438,7 +438,7 @@ export const DEALS = [
     category: 'Gaming',
     sale: 169.99,
     usual: 199.99,
-    link: 'https://www.target.com/s?searchTerm=dualsense+wireless+controller',
+    link: 'https://www.target.com/p/dualsense-edge-wireless-controller-for-playstation-5/-/A-94894749',
     source: 'Target.com',
     signal: 'routine',
     evidence: 'Only $30 off the pro controller. A fair cut, not a standout.',
